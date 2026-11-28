@@ -31,7 +31,7 @@ To practice SQL queries using filtering, sorting, aggregate functions, grouping,
 - 4 location records
 
 ## SQL File
-All queries are available in `assignment2.sql`.
+All queries are available in SQL_Assignment_2_Querying Data.sql File.
 
 ## Tools Used
 - MySQL
